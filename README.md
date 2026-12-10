@@ -67,3 +67,7 @@ The fix is to add a short pause:
 7. Repeat for the other macro.
 
 If it's still unreliable, increase the pauses to 0.2 seconds.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
